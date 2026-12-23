@@ -1,0 +1,24 @@
+:root{--leaf:#1f4d3a;--milk:#f6f7f2;--coffee:#3b2418;--brass:#e0a526}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,serif;background:var(--milk);color:var(--coffee);line-height:1.6;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding-left:20px;padding-right:20px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:18px;padding-bottom:18px}
+a{color:var(--leaf)}
+.brand{font-size:1.3rem;font-weight:bold;text-decoration:none}
+nav{display:flex;gap:18px}
+section{padding-top:40px;padding-bottom:40px}
+h1{font-size:2.2rem;line-height:1.15;margin-bottom:14px}
+h2{margin-bottom:16px;color:var(--leaf)}
+.hero{display:grid;gap:28px}
+.button{display:inline-block;margin-top:20px;padding:12px 22px;background:var(--leaf);color:#fff;text-decoration:none;border-radius:6px}
+.menu{list-style:none;display:grid;gap:20px}
+.menu li{border-top:3px solid var(--brass);padding-top:12px}
+footer{padding-top:24px;padding-bottom:24px;font-size:.9rem}
+/* laptop layout */
+@media (min-width:768px){
+  h1{font-size:3.4rem}
+  .hero{grid-template-columns:1fr 1fr;align-items:center}
+  .menu{grid-template-columns:repeat(3,1fr)}
+}
